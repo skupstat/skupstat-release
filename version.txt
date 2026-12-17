@@ -1,3 +1,3 @@
-2.92
-size=548340
-file=versions/skupstat-2.92.lua
+2.93
+size=549232
+file=versions/skupstat-2.93.lua
