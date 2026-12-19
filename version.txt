@@ -1,4 +1,4 @@
-3.17
-size=592753
-file=versions/skupstat-3.17.lua
-fnv=24e681d8
+3.18
+size=594231
+file=versions/skupstat-3.18.lua
+fnv=5d463de2
